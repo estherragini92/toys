@@ -1,0 +1,192 @@
+*
+{
+   font-family: "Bubblegum Sans", sans-serif;
+}
+.hero {
+      background: url('/toys/assests/images/wholesalebanner.png') center/cover no-repeat;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      color: white;
+      padding-left: 30px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .sort-btn {
+      background: #e91e63;
+      color: white;
+      border-radius: 30px;
+      padding: 10px 20px;
+      border: none;
+    }
+
+    .product-card {
+      border: 1px solid #f3c2cf;
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .product-card img {
+      border-radius: 10px;
+      height: 200px;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .price del {
+      color: gray;
+      font-size: 14px;
+    }
+
+    .btn-cart {
+      background: #e91e63;
+      color: white;
+      border-radius: 30px;
+      padding: 8px 15px;
+      border: none;
+      width: 100%;
+    }
+
+    .sidebar {
+      border-left: 2px solid #f3c2cf;
+      padding-left: 20px;
+    }
+    /*dropdown*/
+
+    select.form-select {
+  background-color: #e91e63;
+  color: #fff;
+  border: none;
+  font-weight: 500;
+}
+
+select.form-select:focus {
+  box-shadow: none;
+  border: none;
+}
+
+/*sidebar*/
+.sidebar {
+  border-left: 2px solid #f3c2cf;
+}
+
+/* Section titles */
+.filter-title {
+  font-weight: 600;
+  border-bottom: 2px solid #000;
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
+/* Checkbox spacing */
+.filter-group .form-check {
+  margin-bottom: 10px;
+}
+
+/* Checkbox style */
+.form-check-input {
+  width: 18px;
+  height: 18px;
+  border: 1px solid #999;
+}
+
+.form-check-input:checked {
+  background-color: #e91e63 !important;
+  border-color: #e91e63 !important;
+}
+
+/* Price slider styling */
+#price-slider {
+  margin-top: 10px;
+}
+
+.noUi-target {
+  height: 4px;
+  background: #f3c2cf !important;
+  border: none;
+}
+
+.noUi-connect {
+  background: #e91e63 !important;
+}
+
+.noUi-handle {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e91e63 !important;
+  border: none;
+  top: -5px;
+}
+/* Reduce thickness */
+.custom-range {
+  height: 4px;
+}
+
+/* Track color */
+.custom-range::-webkit-slider-runnable-track {
+  background: #f3c2cf;
+  height: 4px;
+  border-radius: 10px;
+}
+
+.custom-range::-moz-range-track {
+  background: #f3c2cf;
+  height: 4px;
+}
+
+/* Thumb (circle) */
+.custom-range::-webkit-slider-thumb {
+  background: #e91e63 !important;
+  border: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-top: -5px;
+}
+
+.custom-range::-moz-range-thumb {
+  background: #e91e63 !important;
+  border: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+/*info*/
+
+.feature-box {
+    background-color: #f3dfe3; /* light pink background */
+}
+
+/* Circle Icon */
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: #ff2d5a;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: 28px;
+}
+
+/* Text */
+.feature-box h5 {
+    margin-top: 10px;
+}
+
+.feature-box p {
+    font-size: 15px;
+    color: #333;
+}
+

@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best seller</title>
+    <!--Tailwind css-->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+   <!--font-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Bubblegum+Sans&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+  <!--css-->
+  <style>
+*
+{
+   font-family: "Bubblegum Sans", sans-serif;
+}
+  </style>
+</head>
+<body>
+    <body class="bg-gray-100">
+
+  <!-- HEADER BAR -->
+  <div class="bg-rose-500 text-white text-sm py-2 px-4 flex justify-between">
+    <p>BUYING IN BULK?...CLICK HERE</p>
+    <div class="hidden md:flex items-center space-x-6 whitespace-nowrap">
+      <a href="./delivery info.html">Delivery Information</a>
+      <a href="./track.html">Track My Order</a>
+      <a href="./faq.html">FAQs</a>
+      <!-- CLOCK ICON -->
+    <i class="bi bi-clock"></i>
+
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <div class="bg-rose-500 text-white py-4 px-4 flex items-center justify-between ">
+    <img src="./assests/images/logo.png">
+
+    <input type="text" placeholder="Search for toys..."
+      class="hidden md:block w-1/3 px-4 py-2 rounded-full text-black">
+        <div class="flex items-center gap-3">
+            <button class="bg-white text-red-500 px-4 py-2 rounded-full font-semibold justify-content-md-end">
+            WHOLESALE DEALS
+            </button>
+            <i class="bi bi-cart fs-4 me-2 text-white"></i>
+            <i class="bi bi-person fs-4 text-white"></i>
+        </div>
+  </div>
+
+  <!-- MENU -->
+  <div class="bg-rose-500 text-white text-center py-3 space-x-6 font-semibold">
+    <a href="./index.html">HOME</a>
+    <a href="./categories.html">CATEGORIES</a>
+    <a href="./bestseller.html">BEST SELLER</a>
+    <a href="./blog.html">BLOG</a>
+  </div>
+
+<!--Best Seller Section-->
+
+<!-- HERO / BANNER -->
+<section class="relative">
+  <img src="./assests/images/wholesalebanner.png"
+       class="w-full h-[200px] md:h-[300px] object-cover">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/30"></div>
+
+  <!-- Text + Sort -->
+  <div class="absolute inset-0 flex items-center justify-between px-6 md:px-16">
+
+    <h2 class="text-white text-xl md:text-3xl font-bold">
+      BEST SELLER
+    </h2>
+<div class="relative inline-block">
+  <select class="appearance-none bg-rose-500 text-white px-5 py-2 pr-10 rounded-full outline-none cursor-pointer">
+    <option>Sort by: Featured</option>
+    <option>Price: Low to High</option>
+    <option>Price: High to Low</option>
+    <option>Newest</option>
+    <option>Best Selling</option>
+  </select>
+
+  <!-- Arrow -->
+  <span class="absolute right-3 top-1/2 -translate-y-1/2 text-white pointer-events-none">
+    ⌄
+  </span>
+</div>
+   
+  </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-4 gap-8">
+
+  <!-- LEFT SIDE -->
+  <div class="lg:col-span-3">
+
+    <!-- TITLE -->
+    <div class="text-center mb-10">
+      <h3 class="text-3xl font-bold text-rose-500 mb-4">Best Seller!</h3>
+      <p class="text-gray-700 max-w-2xl mx-auto">
+        At <span class="text-rose-500 font-semibold">Kids Stuff for Less</span>, 
+        we’re fearless! When a line starts to sell well, we try to buy as much 
+        as we can so our customers get the best deals at wholesale prices.
+      </p>
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+      <!-- CARD (Repeat 10 times) -->
+      <!-- 1 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/best seller 1.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Coloring Books</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹1520</p>
+        <p class="font-bold mb-3">NOW ₹1200</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+      <!-- 2 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/best seller 2.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Mini Space Slime</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹580</p>
+        <p class="font-bold mb-3">NOW ₹320</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+      <!-- 3 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/best seller 3.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Squishy Balls</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹1520</p>
+        <p class="font-bold mb-3">NOW ₹1200</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+      <!-- 4 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/best seller 4.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Rubber Ducks</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹800</p>
+        <p class="font-bold mb-3">NOW ₹500</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+      <!-- 5 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/best seller 5.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Toy Bus</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹900</p>
+        <p class="font-bold mb-3">NOW ₹600</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+      <!-- 6 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/best seller 6.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Building Blocks</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹1100</p>
+        <p class="font-bold mb-3">NOW ₹850</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+      <!-- 7 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/best seller 7.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Puzzle Toys</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹700</p>
+        <p class="font-bold mb-3">NOW ₹450</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+      <!-- 8 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/best seller 8.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Toy Plane</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹950</p>
+        <p class="font-bold mb-3">NOW ₹700</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+      <!-- 9 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/best seller 9.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Baby Toys</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹600</p>
+        <p class="font-bold mb-3">NOW ₹400</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+      <!-- 10 -->
+      <div class="border border-rose-500 rounded-xl p-4 text-center">
+        <img src="./assests/images/reg best seller 1.png" class="rounded-lg mx-auto mb-3">
+        <h4 class="font-semibold">Kids Fun Set</h4>
+        <p class="text-sm text-gray-500 line-through">MRP: ₹1300</p>
+        <p class="font-bold mb-3">NOW ₹1000</p>
+        <button class="bg-rose-500 text-white px-4 py-2 rounded-full text-sm">ADD TO BASKET</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- RIGHT FILTER -->
+  <!-- FILTER SIDEBAR -->
+<div class="border-l-2 border-rose-500 pl-6 space-y-8 py-14">
+
+  <h3 class="text-xl font-bold">Filter</h3>
+
+  <!-- PRICE -->
+  <div>
+    <h4 class="font-semibold mb-2 underline">Filter by Price</h4>
+
+    <div class="flex justify-between text-sm text-gray-600 mb-1">
+      <span>₹100</span>
+      <span>₹5000</span>
+    </div>
+
+    <input 
+      type="range" 
+      min="100" 
+      max="5000" 
+      value="100"
+      oninput="priceValue.innerText = '₹' + this.value"
+      class="w-full accent-pink-600"
+    >
+
+    <div id="priceValue" class="text-center mt-2 text-rose-500 font-semibold">
+      ₹100
+    </div>
+  </div>
+
+  <!-- BRANDS -->
+  <div>
+    <h4 class="font-semibold mb-3 underline">Filter by Brands</h4>
+
+    <div class="space-y-2 text-gray-700">
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> LEGO
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> Barbie
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> Hasbro
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> Mattel
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox"> Fisher-Price
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500" > Playmobil
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> Nerf
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> Melissa
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500" > VTech
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> Hot Wheels
+      </label>
+    </div>
+  </div>
+
+  <!-- AGE -->
+  <div>
+    <h4 class="font-semibold mb-3 underline">Filter by Age</h4>
+
+    <div class="space-y-2 text-gray-700">
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> 0–5 months
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox"class="accent-rose-500" > 5–8 months
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> 8–12 months
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> 1–2 years
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> 2–3 years
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> 3–4 years
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> 4–6 years
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> 7–10 years
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> 10–12 years
+      </label>
+      <label class="flex items-center gap-2">
+        <input type="checkbox" class="accent-rose-500"> 12–14 years
+      </label>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!--info-->
+
+<section class="py-10 px-4">
+  <div class="max-w-6xl mx-auto bg-pink-100 rounded-2xl py-10 px-6">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center">
+
+      <!-- DELIVERY -->
+      <div>
+        <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-rose-500 text-white mb-4 text-xl">
+          <i class="bi bi-truck"></i>
+        </div>
+        <h3 class="text-rose-500 font-bold text-lg mb-2">DELIVERY</h3>
+        <p class="text-gray-700">Delivered within<br>2 to 3 days</p>
+      </div>
+
+      <!-- PAYMENT -->
+      <div>
+        <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-rose-500 text-white mb-4 text-xl">
+          <i class="bi bi-credit-card"></i>
+        </div>
+        <h3 class="text-rose-500 font-bold text-lg mb-2">PAYMENT</h3>
+        <p class="text-gray-700">Secured<br>payment</p>
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+        <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-rose-500 text-white mb-4 text-xl">
+          <i class="bi bi-telephone"></i>
+        </div>
+        <h3 class="text-rose-500 font-bold text-lg mb-2">CONTACT</h3>
+        <p class="text-gray-700">
+          90000 91245<br>91427 84571
+        </p>
+      </div>
+
+      <!-- LOCATION -->
+      <div>
+        <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-rose-500 text-white mb-4 text-xl">
+          <i class="bi bi-geo-alt"></i>
+        </div>
+        <h3 class="text-rose-500 font-bold text-lg mb-2">LOCATION</h3>
+        <p class="text-gray-700">Salem,<br>Tamilnadu</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- FOOTER -->
+  <footer class="bg-rose-500 text-white py-10">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-6 text-center md:text-left">
+
+      <div>
+        <h2 class="text-2xl font-bold mb-3">K STUFFS</h2>
+        <p>We are a leading toy store bringing exciting goods all over the country.</p>
+      </div>
+
+      <div>
+        <h3 class="font-bold mb-3">NAVIGATE</h3>
+        <ul class="space-y-2">
+          <li>Privacy Policy</li>
+          <li>Terms & Conditions</li>
+          <li>How to Order</li>
+          <li>About Us</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-bold mb-3">K-STUFFS</h3>
+        <p>Phone: +91 90000 91010</p>
+        <p>Email: kstuffs@gmail.com</p>
+      </div>
+
+    </div>
+<!-- Social Icons -->
+    <div class="text-center my-3">
+      <a href="#" class="text-white mx-2"><i class="bi bi-twitter"></i></a>
+      <a href="#" class="text-white mx-2"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white mx-2"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-white mx-2"><i class="bi bi-youtube"></i></a>
+      <a href="#" class="text-white mx-2"><i class="bi bi-linkedin"></i></a>
+      <a href="#" class="text-white mx-2"><i class="bi bi-tiktok"></i></a>
+    </div>
+
+    <p class="text-center mt-6">© 2022 Kids Stuff Ltd</p>
+  </footer>
+
+</body>
+</html>

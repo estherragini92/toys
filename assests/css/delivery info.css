@@ -1,0 +1,48 @@
+*
+{
+   font-family: "Bubblegum Sans", sans-serif;
+}
+.hero-section {
+  background-color: #e6cf6a; /* yellow background */
+}
+
+.hero-section h2 {
+  color: #e91e63; /* pink text */
+  letter-spacing: 1px;
+}
+
+.banner p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+}
+
+/*info*/
+
+.feature-box {
+    background-color: #f3dfe3; /* light pink background */
+}
+
+/* Circle Icon */
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: #ff2d5a;
+    color: white !important;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: 28px;
+}
+
+/* Text */
+.feature-box h5 {
+    margin-top: 10px;
+}
+
+.feature-box p {
+    font-size: 15px;
+    color: #333;
+}
